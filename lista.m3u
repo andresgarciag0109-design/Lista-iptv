@@ -1,10 +1,2 @@
-#EXTM3U
-#EXTINF:-1 group-title="TV Latina",Canal Capital Colombia
-https://mdstrm.com/live-stream-playlist/5c8d0fd2b6b7d300118b1c6c.m3u8
-#EXTINF:-1 group-title="TV Latina",Telemedellin
-https://streaming.telemedellin.tv/hls/telemedellin.m3u8
-#EXTINF:-1 group-title="TV Latina",Canal 14 Mexico
-https://5ef74b259c6f8.streamlock.net/live14/ngrp:live_all/playlist.m3u8
-...
-#EXTINF:-1 group-title="Musica",Vevo Latino
-https://linear-223.frequency.stream/dist/plex/223/hls/master/playlist.m3u8
+#EXTINF:-1 group-title="Peliculas 24/7",Runtime Movies
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2552
